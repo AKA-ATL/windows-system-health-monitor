@@ -1,0 +1,2 @@
+Timestamp,OperatingSystem,Architecture,TotalRAMGB,UsedRAMGB,FreeRAMGB,RAMUsagePercent,MemoryStatus,LastBootTime
+2026-12-18 12:00:00,Microsoft Windows 11 Pro,64-bit,16,13.2,2.8,82.5,WARNING,2026-12-18 08:00:00
