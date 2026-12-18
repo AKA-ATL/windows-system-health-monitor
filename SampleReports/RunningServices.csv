@@ -1,0 +1,9 @@
+Name,DisplayName,Status
+Dhcp,DHCP Client,Running
+Dnscache,DNS Client,Running
+EventLog,Windows Event Log,Running
+WinDefend,Microsoft Defender Antivirus Service,Running
+Winmgmt,Windows Management Instrumentation,Running
+mpssvc,Windows Defender Firewall,Running
+Schedule,Task Scheduler,Running
+ClickToRunSvc,Microsoft Office Click-to-Run Service,Running
