@@ -1,0 +1,16 @@
+# Exclude generated diagnostic reports
+Reports/
+*.csv
+
+# Allow sanitized sample reports
+!SampleReports/
+!SampleReports/*.csv
+
+# Exclude temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# Exclude local environment settings
+.env
+.vscode/
